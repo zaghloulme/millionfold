@@ -35,19 +35,19 @@ This protocol removes those escape hatches. It makes courage a rule, not a perso
 
 ## Install
 
-Drop this folder into your skills directory:
+```bash
+npx skills add zaghloulme/millionfold
+```
+
+Or manually — drop this folder into your skills directory:
 
 ```
 ~/.agents/skills/millionfold/SKILL.md
 ```
 
-Or project-level:
-
-```
-your-project/.agents/skills/millionfold/SKILL.md
-```
-
 Any agent that supports the [Agent Skills](https://agentskills.io) format will discover it automatically.
+
+[![skills.sh](https://skills.sh/b/zaghloulme/millionfold)](https://skills.sh/zaghloulme/millionfold)
 
 ## When it activates
 
